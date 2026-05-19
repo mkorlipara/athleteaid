@@ -1,0 +1,66 @@
+[
+  {
+    "id": "major_deformity",
+    "label": "Major deformity",
+    "keywords": ["deformity", "bent", "out of place", "dislocated looking", "obvious deformity"],
+    "regions": ["all"],
+    "urgent": true,
+    "recommended_action": "Seek urgent medical evaluation now. Visible deformity may need immediate assessment."
+  },
+  {
+    "id": "cannot_bear_weight",
+    "label": "Inability to bear weight",
+    "keywords": ["cannot bear weight", "can't bear weight", "unable to walk", "cannot walk", "non-weight bearing"],
+    "regions": ["knee", "ankle_foot", "hip"],
+    "urgent": true,
+    "recommended_action": "Seek prompt medical evaluation. Inability to bear weight after lower-limb injury warrants clinician assessment."
+  },
+  {
+    "id": "rapid_swelling",
+    "label": "Rapidly increasing swelling",
+    "keywords": ["rapidly increasing swelling", "swelling getting worse quickly", "ballooning swelling"],
+    "regions": ["all"],
+    "urgent": true,
+    "recommended_action": "Seek urgent medical evaluation if swelling is rapidly worsening, especially after trauma."
+  },
+  {
+    "id": "numbness_weakness",
+    "label": "Numbness or weakness",
+    "keywords": ["numbness", "tingling", "weakness", "foot drop", "can't lift", "giving way"],
+    "regions": ["all"],
+    "urgent": true,
+    "recommended_action": "Seek urgent medical evaluation. Numbness or weakness may signal nerve involvement."
+  },
+  {
+    "id": "severe_pain_trauma",
+    "label": "Severe pain after trauma",
+    "keywords": ["severe pain after", "worst pain", "collision", "major trauma", "high impact"],
+    "regions": ["all"],
+    "urgent": true,
+    "recommended_action": "Seek urgent medical evaluation after high-energy trauma with severe pain."
+  },
+  {
+    "id": "fever_joint",
+    "label": "Fever with joint pain or swelling",
+    "keywords": ["fever", "chills", "feeling ill with joint"],
+    "regions": ["all"],
+    "urgent": true,
+    "recommended_action": "Seek urgent medical evaluation. Fever with joint symptoms needs clinician assessment."
+  },
+  {
+    "id": "cauda_equina",
+    "label": "Bladder or bowel changes with back pain",
+    "keywords": ["bladder", "bowel", "incontinence", "retention", "saddle numbness", "can't urinate"],
+    "regions": ["lower_back", "neck"],
+    "urgent": true,
+    "recommended_action": "Seek emergency care immediately. These symptoms with back pain can be urgent."
+  },
+  {
+    "id": "chest_breathing",
+    "label": "Chest pain or trouble breathing",
+    "keywords": ["chest pain", "trouble breathing", "shortness of breath", "can't breathe"],
+    "regions": ["all"],
+    "urgent": true,
+    "recommended_action": "Call emergency services or seek emergency care immediately."
+  }
+]

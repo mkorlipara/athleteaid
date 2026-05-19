@@ -1,0 +1,43 @@
+services:
+  db:
+    image: postgres:16-alpine
+    environment:
+      POSTGRES_USER: athleteaid
+      POSTGRES_PASSWORD: athleteaid
+      POSTGRES_DB: athleteaid
+    ports:
+      # Host port only for optional DB tools; API uses db:5432 inside the network.
+      # Override if 15432 is taken: POSTGRES_PORT=15433 make dev-backend
+      - "${POSTGRES_PORT:-15432}:5432"
+    volumes:
+      - athleteaid_pgdata:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U athleteaid -d athleteaid"]
+      interval: 5s
+      timeout: 5s
+      retries: 5
+
+  api:
+    build:
+      context: ./apps/api
+      dockerfile: Dockerfile
+    ports:
+      - "${API_PORT:-8000}:8000"
+    environment:
+      DATABASE_URL: postgresql+asyncpg://athleteaid:athleteaid@db:5432/athleteaid
+      LLM_API_KEY: ${LLM_API_KEY:-}
+      LLM_MODEL: ${LLM_MODEL:-gpt-4o-mini}
+      UPLOAD_DIR: /app/uploads
+      MAX_UPLOAD_MB: ${MAX_UPLOAD_MB:-5}
+      ENV: ${ENV:-development}
+    volumes:
+      - ./apps/api:/app
+      - api_uploads:/app/uploads
+    depends_on:
+      db:
+        condition: service_healthy
+    command: uvicorn app.main:app --host 0.0.0.0 --port 8000 --reload
+
+volumes:
+  athleteaid_pgdata:
+  api_uploads:

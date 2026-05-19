@@ -1,0 +1,34 @@
+{
+  "expo": {
+    "name": "AthleteAid",
+    "slug": "athleteaid-diagnose-it",
+    "version": "0.1.0",
+    "orientation": "portrait",
+    "scheme": "athleteaid",
+    "userInterfaceStyle": "automatic",
+    "newArchEnabled": true,
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.athleteaid.app"
+    },
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#0f766e"
+      },
+      "package": "com.athleteaid.app"
+    },
+    "plugins": [
+      "expo-router",
+      [
+        "expo-image-picker",
+        {
+          "photosPermission": "Allow AthleteAid to access photos for optional injury area images.",
+          "cameraPermission": "Allow AthleteAid to use the camera for optional injury area images."
+        }
+      ]
+    ],
+    "experiments": {
+      "typedRoutes": true
+    }
+  }
+}

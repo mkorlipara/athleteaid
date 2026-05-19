@@ -1,0 +1,74 @@
+[
+  {
+    "id": "neck",
+    "displayName": "Neck",
+    "sideSupported": true,
+    "commonStructures": ["cervical vertebrae", "cervical discs", "facet joints", "trapezius", "sternocleidomastoid", "cervical nerve roots"],
+    "commonPainPatterns": ["posterior neck pain", "radiating arm pain", "stiffness with rotation"],
+    "redFlags": ["numbness or weakness in arms", "severe trauma", "fever with neck stiffness", "trouble breathing"],
+    "commonQuestions": ["Did pain start after trauma?", "Any numbness or tingling in arms?", "Any fever or headache?"]
+  },
+  {
+    "id": "shoulder",
+    "displayName": "Shoulder",
+    "sideSupported": true,
+    "commonStructures": ["rotator cuff", "glenohumeral joint", "AC joint", "biceps tendon", "labrum", "deltoid"],
+    "commonPainPatterns": ["anterior shoulder pain", "lateral shoulder pain", "pain with overhead motion"],
+    "redFlags": ["major deformity", "inability to lift arm", "numbness or weakness", "severe pain after trauma"],
+    "commonQuestions": ["Does overhead motion hurt?", "Was there a pop or fall?", "Night pain?"]
+  },
+  {
+    "id": "elbow",
+    "displayName": "Elbow",
+    "sideSupported": true,
+    "commonStructures": ["lateral epicondyle", "medial epicondyle", "olecranon", "ulnar collateral ligament", "radial head", "biceps insertion"],
+    "commonPainPatterns": ["lateral elbow pain", "medial elbow pain", "posterior elbow pain"],
+    "redFlags": ["major deformity", "numbness in hand", "severe swelling after trauma", "inability to bend elbow"],
+    "commonQuestions": ["Grip or lifting pain?", "Numbness in ring/small finger?", "Recent repetitive activity?"]
+  },
+  {
+    "id": "wrist_hand",
+    "displayName": "Wrist / Hand",
+    "sideSupported": true,
+    "commonStructures": ["scaphoid", "triangular fibrocartilage", "carpal tunnel", "flexor tendons", "extensor tendons", "metacarpals"],
+    "commonPainPatterns": ["volar wrist pain", "dorsal wrist pain", "thumb base pain", "finger pain"],
+    "redFlags": ["major deformity", "numbness in whole hand", "severe pain after fall on outstretched hand", "rapidly increasing swelling"],
+    "commonQuestions": ["Which finger or wrist area hurts most?", "Numbness or tingling?", "Fall on outstretched hand?"]
+  },
+  {
+    "id": "lower_back",
+    "displayName": "Lower Back",
+    "sideSupported": false,
+    "commonStructures": ["lumbar discs", "facet joints", "paraspinal muscles", "sacroiliac joint", "lumbar nerve roots"],
+    "commonPainPatterns": ["central low back pain", "radiating leg pain", "stiffness after sitting"],
+    "redFlags": ["loss of bladder or bowel control", "saddle numbness", "progressive leg weakness", "fever with back pain", "severe trauma"],
+    "commonQuestions": ["Any leg numbness or weakness?", "Bladder or bowel changes?", "Pain radiating below knee?"]
+  },
+  {
+    "id": "hip",
+    "displayName": "Hip",
+    "sideSupported": true,
+    "commonStructures": ["hip joint", "labrum", "gluteus medius", "iliopsoas", "greater trochanter", "hamstring origin"],
+    "commonPainPatterns": ["groin pain", "lateral hip pain", "posterior hip pain"],
+    "redFlags": ["inability to bear weight", "major deformity", "fever with hip pain", "severe pain after fall"],
+    "commonQuestions": ["Groin or side of hip pain?", "Clicking or catching?", "Pain with stairs?"]
+  },
+  {
+    "id": "knee",
+    "displayName": "Knee",
+    "sideSupported": true,
+    "commonStructures": ["patellar tendon", "quadriceps tendon", "ACL", "PCL", "MCL", "LCL", "meniscus", "patella", "tibiofemoral joint"],
+    "commonPainPatterns": ["anterior knee pain", "medial knee pain", "lateral knee pain", "posterior knee pain"],
+    "redFlags": ["inability to bear weight", "major deformity", "rapidly increasing swelling", "fever", "numbness or weakness", "severe pain after trauma"],
+    "commonQuestions": ["Did the pain start suddenly or gradually?", "Was there a pop at the time of injury?", "Can you bear weight?", "Is there swelling?", "Does the knee feel unstable?"]
+  },
+  {
+    "id": "ankle_foot",
+    "displayName": "Ankle / Foot",
+    "sideSupported": true,
+    "commonStructures": ["lateral ligaments", "deltoid ligament", "Achilles tendon", "peroneal tendons", "plantar fascia", "metatarsals"],
+    "commonPainPatterns": ["lateral ankle pain", "medial ankle pain", "heel pain", "forefoot pain"],
+    "redFlags": ["inability to bear weight", "major deformity", "rapidly increasing swelling", "numbness or weakness", "severe pain after trauma"],
+    "commonQuestions": ["Can you bear weight?", "Which side of ankle hurts?", "Heel pain with first steps?"]
+  }
+]

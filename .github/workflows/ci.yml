@@ -1,0 +1,83 @@
+name: CI
+
+on:
+  push:
+    branches: [main, master]
+  pull_request:
+    branches: [main, master]
+
+jobs:
+  backend:
+    runs-on: ubuntu-latest
+    services:
+      postgres:
+        image: postgres:16-alpine
+        env:
+          POSTGRES_USER: athleteaid
+          POSTGRES_PASSWORD: athleteaid
+          POSTGRES_DB: athleteaid
+        ports:
+          - 5432:5432
+        options: >-
+          --health-cmd pg_isready
+          --health-interval 10s
+          --health-timeout 5s
+          --health-retries 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install backend deps
+        working-directory: apps/api
+        run: |
+          pip install -e ".[dev]"
+      - name: Lint backend
+        working-directory: apps/api
+        run: ruff check . && ruff format --check .
+      - name: Test backend
+        working-directory: apps/api
+        env:
+          DATABASE_URL: postgresql+asyncpg://athleteaid:athleteaid@localhost:5432/athleteaid
+          ENV: test
+        run: python -m pytest -q
+
+  shared:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+      - name: Typecheck shared
+        working-directory: packages/shared
+        run: |
+          npm ci
+          npm run typecheck
+
+  mobile:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+      - name: Install mobile deps
+        working-directory: apps/mobile
+        run: npm ci
+      - name: Lint mobile
+        working-directory: apps/mobile
+        run: npm run lint
+      - name: Typecheck mobile
+        working-directory: apps/mobile
+        run: npm run typecheck
+      - name: Test mobile
+        working-directory: apps/mobile
+        run: npm test -- --passWithNoTests
+
+  docker:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Build API image
+        run: docker compose build api

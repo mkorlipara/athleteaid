@@ -1,0 +1,139 @@
+[
+  {
+    "id": "posterior_thigh_doms",
+    "regions": ["knee", "hip"],
+    "sub_regions": ["hamstring", "hamstring_origin", "quadriceps"],
+    "tags": ["doms", "gradual", "overuse", "football", "hamstring", "sore"],
+    "max_pain_severity": 7,
+    "category": "Delayed onset muscle soreness (DOMS) — hamstring / posterior thigh (educational)",
+    "snippet": "Soreness in the hamstrings that peaks 24–72 hours after football or hard training — especially if you felt fine the day right after activity — is a pattern often consistent with delayed onset muscle soreness (DOMS). This is common after eccentric loading (sprinting, decelerating). A clinician would rule out acute strain if pain was sudden and severe at the time of injury.",
+    "conservative_care": [
+      "Light activity and gentle stretching as tolerated",
+      "Gradual return to sprinting over several days",
+      "Stay hydrated; avoid aggressive deep massage in the first 24–48 hours if very tender"
+    ],
+    "seek_care_if": [
+      "Sudden severe pain at time of injury with bruising or a pop",
+      "Numbness, weakness, or inability to run or bear weight",
+      "Pain not improving after 10–14 days"
+    ]
+  },
+  {
+    "id": "groin_doms",
+    "regions": ["hip", "knee"],
+    "sub_regions": ["groin", "groin_hip", "adductor"],
+    "tags": ["doms", "gradual", "football", "groin", "overuse", "sore"],
+    "max_pain_severity": 7,
+    "category": "Delayed onset muscle soreness or adductor soreness after sport (educational)",
+    "snippet": "Bilateral groin or inner-thigh soreness after football or cutting sports, worsening a day or two later with otherwise good function, can be consistent with DOMS involving adductors or hip flexors. Sudden sharp groin pain during a kick would raise concern for strain and warrant exam.",
+    "conservative_care": [
+      "Reduce cutting and kicking volume temporarily",
+      "Gentle hip mobility and adductor stretching as tolerated",
+      "Progressive return to sport when soreness improves daily"
+    ],
+    "seek_care_if": [
+      "One-sided severe groin pain with inability to bear weight",
+      "Swelling, fever, or night pain",
+      "Symptoms persist beyond 2 weeks"
+    ]
+  },
+  {
+    "id": "general_doms",
+    "regions": ["neck", "shoulder", "elbow", "wrist_hand", "lower_back", "hip", "knee", "ankle_foot"],
+    "tags": ["doms", "gradual", "overuse", "sore"],
+    "max_pain_severity": 6,
+    "category": "Delayed onset muscle soreness (DOMS) — general (educational)",
+    "snippet": "Muscle soreness that appears or peaks 1–3 days after unfamiliar or intense exercise — with stiffness improving over several days — commonly fits DOMS. It is not a diagnosis of tissue damage severity; clinicians evaluate if pain is out of proportion or accompanied by red flags.",
+    "conservative_care": [
+      "Active recovery: light movement, not complete bed rest",
+      "Gradual reload of training volume (roughly 10% rule)",
+      "Sleep and nutrition support recovery"
+    ],
+    "seek_care_if": [
+      "Pain is severe, one-sided, or followed a pop / acute injury",
+      "Neurologic symptoms or swelling out of proportion",
+      "No improvement after 7–10 days"
+    ]
+  },
+  {
+    "id": "knee_overuse",
+    "regions": ["knee"],
+    "tags": ["overuse", "gradual", "anterior", "running"],
+    "category": "Patellofemoral or tendinopathy pattern (educational)",
+    "snippet": "Gradual anterior knee pain with running or stairs can be consistent with patellofemoral irritation or patellar tendinopathy. A clinician would examine tracking, strength, and loading history.",
+    "conservative_care": ["Relative rest from aggravating activity", "Ice after activity if helpful", "Gradual return with loading management"],
+    "seek_care_if": ["Locking, giving way, or inability to bear weight", "Swelling that worsens quickly", "Pain not improving over 1-2 weeks"]
+  },
+  {
+    "id": "ankle_sprain",
+    "regions": ["ankle_foot"],
+    "tags": ["twist", "lateral", "swelling", "inversion"],
+    "category": "Lateral ankle sprain pattern (educational)",
+    "snippet": "Twisting injury with lateral ankle pain and swelling can be consistent with lateral ligament sprain. Severity varies; inability to bear weight increases concern.",
+    "conservative_care": ["Protection and elevation", "Compression if comfortable", "Early range of motion as tolerated"],
+    "seek_care_if": ["Cannot bear weight", "Numbness in foot", "Severe deformity"]
+  },
+  {
+    "id": "shoulder_strain",
+    "regions": ["shoulder"],
+    "tags": ["lifting", "overuse", "deltoid", "mild"],
+    "category": "Muscle strain or overuse pattern (educational)",
+    "snippet": "Mild shoulder soreness after lifting with full range of motion may be consistent with muscle strain or overuse. Pain with overhead activity is common in rotator cuff irritation.",
+    "conservative_care": ["Modify painful activities", "Gentle mobility", "Gradual strengthening when pain allows"],
+    "seek_care_if": ["Sudden severe pain", "Inability to lift arm", "Numbness or weakness"]
+  },
+  {
+    "id": "lower_back_radicular",
+    "regions": ["lower_back"],
+    "tags": ["numbness", "leg", "weakness", "radiating"],
+    "category": "Possible nerve root irritation pattern (educational)",
+    "snippet": "Lower back pain with leg numbness or weakness can be consistent with nerve root irritation. Urgent evaluation is important when weakness or bladder/bowel symptoms are present.",
+    "conservative_care": ["Avoid aggravating positions", "Short periods of gentle movement as tolerated"],
+    "seek_care_if": ["Progressive weakness", "Saddle numbness", "Bladder or bowel changes", "Fever"]
+  },
+  {
+    "id": "knee_trauma",
+    "regions": ["knee"],
+    "tags": ["impact", "collision", "deformity", "trauma"],
+    "category": "Acute knee injury pattern (educational)",
+    "snippet": "Knee pain after collision with deformity or severe swelling warrants urgent evaluation. Possible explanations include bone bruise, ligament injury, or meniscus irritation—diagnosis requires exam and often imaging.",
+    "conservative_care": ["Do not force through severe pain", "Protect the knee until evaluated"],
+    "seek_care_if": ["Major deformity", "Cannot bear weight", "Rapid swelling", "Numbness or weakness"]
+  },
+  {
+    "id": "neck_strain",
+    "regions": ["neck"],
+    "tags": ["gradual", "stiffness", "posture"],
+    "category": "Neck muscle strain pattern (educational)",
+    "snippet": "Gradual neck stiffness without trauma may be consistent with muscle strain or postural irritation. Red flags include arm weakness, fever, or breathing difficulty.",
+    "conservative_care": ["Gentle range of motion", "Heat or ice as preferred", "Ergonomic adjustments"],
+    "seek_care_if": ["Trauma", "Fever", "Arm numbness or weakness", "Severe headache"]
+  },
+  {
+    "id": "hip_overuse",
+    "regions": ["hip"],
+    "tags": ["running", "groin", "overuse"],
+    "category": "Hip or groin overuse pattern (educational)",
+    "snippet": "Groin or lateral hip pain with running may relate to hip flexor, adductor, or gluteal tendinopathy patterns. Clinical exam clarifies the source.",
+    "conservative_care": ["Reduce aggravating mileage", "Hip strengthening when pain allows"],
+    "seek_care_if": ["Cannot bear weight", "Fever", "Sudden severe pain after fall"]
+  },
+  {
+    "id": "elbow_tendinopathy",
+    "regions": ["elbow"],
+    "tags": ["overuse", "grip", "lateral"],
+    "category": "Elbow tendinopathy pattern (educational)",
+    "snippet": "Lateral elbow pain with gripping or repetitive activity can be consistent with extensor tendinopathy (often called tennis elbow in educational contexts).",
+    "conservative_care": ["Modify gripping activities", "Eccentric loading when appropriate under guidance"],
+    "seek_care_if": ["Severe trauma", "Numbness in hand", "Inability to bend elbow"]
+  },
+  {
+    "id": "wrist_fall",
+    "regions": ["wrist_hand"],
+    "tags": ["fall", "impact", "swelling"],
+    "category": "Wrist injury after fall (educational)",
+    "snippet": "Pain and swelling after fall on an outstretched hand can involve wrist bones or ligaments. Persistent snuffbox tenderness especially warrants clinician evaluation.",
+    "conservative_care": ["Splinting comfort if advised by clinician", "Elevation"],
+    "seek_care_if": ["Severe deformity", "Numbness", "Pain not improving"]
+  }
+]
